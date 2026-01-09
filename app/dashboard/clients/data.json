@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "name": "Maria Silva Santos",
+    "email": "maria.silva@email.com",
+    "cpf": "123.456.789-00",
+    "address": {
+      "street": "Rua das Flores",
+      "number": "123",
+      "complement": "Apto 45",
+      "neighborhood": "Centro",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01310-100"
+    },
+    "phone": "(11) 98765-4321",
+    "registrationDate": "2024-01-15",
+    "status": "active",
+    "totalPurchases": 15420.5,
+    "lastPurchase": "2024-12-10",
+    "totalOrders": 23
+  },
+  {
+    "id": 2,
+    "name": "João Pedro Oliveira",
+    "email": "joao.oliveira@email.com",
+    "cpf": "987.654.321-00",
+    "address": {
+      "street": "Avenida Paulista",
+      "number": "1500",
+      "complement": "Sala 201",
+      "neighborhood": "Bela Vista",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01310-200"
+    },
+    "phone": "(11) 91234-5678",
+    "registrationDate": "2023-11-20",
+    "status": "active",
+    "totalPurchases": 28950.75,
+    "lastPurchase": "2024-12-15",
+    "totalOrders": 45
+  },
+  {
+    "id": 3,
+    "name": "Ana Carolina Costa",
+    "email": "ana.costa@email.com",
+    "cpf": "456.789.123-00",
+    "address": {
+      "street": "Rua Augusta",
+      "number": "789",
+      "complement": "",
+      "neighborhood": "Consolação",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01305-100"
+    },
+    "phone": "(11) 99876-5432",
+    "registrationDate": "2024-03-10",
+    "status": "active",
+    "totalPurchases": 8750.3,
+    "lastPurchase": "2024-12-08",
+    "totalOrders": 12
+  },
+  {
+    "id": 4,
+    "name": "Carlos Eduardo Ferreira",
+    "email": "carlos.ferreira@email.com",
+    "cpf": "789.123.456-00",
+    "address": {
+      "street": "Rua dos Três Irmãos",
+      "number": "456",
+      "complement": "Casa 2",
+      "neighborhood": "Vila Madalena",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "05433-000"
+    },
+    "phone": "(11) 97654-3210",
+    "registrationDate": "2023-09-05",
+    "status": "inactive",
+    "totalPurchases": 5230.8,
+    "lastPurchase": "2024-08-20",
+    "totalOrders": 8
+  },
+  {
+    "id": 5,
+    "name": "Fernanda Almeida",
+    "email": "fernanda.almeida@email.com",
+    "cpf": "321.654.987-00",
+    "address": {
+      "street": "Avenida Faria Lima",
+      "number": "2000",
+      "complement": "Conjunto 305",
+      "neighborhood": "Itaim Bibi",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01452-000"
+    },
+    "phone": "(11) 94567-8901",
+    "registrationDate": "2024-02-28",
+    "status": "active",
+    "totalPurchases": 18900.25,
+    "lastPurchase": "2024-12-12",
+    "totalOrders": 31
+  },
+  {
+    "id": 6,
+    "name": "Roberto Santos Lima",
+    "email": "roberto.lima@email.com",
+    "cpf": "654.321.987-00",
+    "address": {
+      "street": "Rua Oscar Freire",
+      "number": "1200",
+      "complement": "Loja 5",
+      "neighborhood": "Jardins",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01426-001"
+    },
+    "phone": "(11) 93456-7890",
+    "registrationDate": "2023-12-15",
+    "status": "active",
+    "totalPurchases": 32500.9,
+    "lastPurchase": "2024-12-14",
+    "totalOrders": 52
+  },
+  {
+    "id": 7,
+    "name": "Juliana Rodrigues",
+    "email": "juliana.rodrigues@email.com",
+    "cpf": "147.258.369-00",
+    "address": {
+      "street": "Rua Haddock Lobo",
+      "number": "800",
+      "complement": "Apto 1201",
+      "neighborhood": "Cerqueira César",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01414-000"
+    },
+    "phone": "(11) 92345-6789",
+    "registrationDate": "2024-05-22",
+    "status": "active",
+    "totalPurchases": 11200.4,
+    "lastPurchase": "2024-12-11",
+    "totalOrders": 18
+  },
+  {
+    "id": 8,
+    "name": "Paulo Henrique Souza",
+    "email": "paulo.souza@email.com",
+    "cpf": "258.369.147-00",
+    "address": {
+      "street": "Avenida Rebouças",
+      "number": "3000",
+      "complement": "",
+      "neighborhood": "Pinheiros",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "05402-000"
+    },
+    "phone": "(11) 91234-5678",
+    "registrationDate": "2024-01-08",
+    "status": "active",
+    "totalPurchases": 7650.15,
+    "lastPurchase": "2024-12-09",
+    "totalOrders": 14
+  },
+  {
+    "id": 9,
+    "name": "Larissa Martins",
+    "email": "larissa.martins@email.com",
+    "cpf": "369.147.258-00",
+    "address": {
+      "street": "Rua dos Pinheiros",
+      "number": "500",
+      "complement": "Bloco B, Apto 302",
+      "neighborhood": "Pinheiros",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "05422-001"
+    },
+    "phone": "(11) 90123-4567",
+    "registrationDate": "2023-10-30",
+    "status": "inactive",
+    "totalPurchases": 4200.6,
+    "lastPurchase": "2024-07-15",
+    "totalOrders": 6
+  },
+  {
+    "id": 10,
+    "name": "Ricardo Pereira",
+    "email": "ricardo.pereira@email.com",
+    "cpf": "741.852.963-00",
+    "address": {
+      "street": "Avenida Brigadeiro Faria Lima",
+      "number": "3500",
+      "complement": "Sala 1502",
+      "neighborhood": "Itaim Bibi",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "04538-132"
+    },
+    "phone": "(11) 99012-3456",
+    "registrationDate": "2024-04-12",
+    "status": "active",
+    "totalPurchases": 22100.7,
+    "lastPurchase": "2024-12-13",
+    "totalOrders": 38
+  },
+  {
+    "id": 11,
+    "name": "Beatriz Araújo",
+    "email": "beatriz.araujo@email.com",
+    "cpf": "852.963.741-00",
+    "address": {
+      "street": "Rua da Consolação",
+      "number": "2500",
+      "complement": "Apto 801",
+      "neighborhood": "Consolação",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01302-000"
+    },
+    "phone": "(11) 98901-2345",
+    "registrationDate": "2024-06-18",
+    "status": "active",
+    "totalPurchases": 9800.45,
+    "lastPurchase": "2024-12-07",
+    "totalOrders": 16
+  },
+  {
+    "id": 12,
+    "name": "Marcos Vinicius Rocha",
+    "email": "marcos.rocha@email.com",
+    "cpf": "963.741.852-00",
+    "address": {
+      "street": "Rua Bela Cintra",
+      "number": "1800",
+      "complement": "",
+      "neighborhood": "Consolação",
+      "city": "São Paulo",
+      "state": "SP",
+      "zipCode": "01315-000"
+    },
+    "phone": "(11) 97890-1234",
+    "registrationDate": "2023-08-25",
+    "status": "active",
+    "totalPurchases": 15600.3,
+    "lastPurchase": "2024-12-06",
+    "totalOrders": 27
+  }
+]
